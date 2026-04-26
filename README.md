@@ -23,32 +23,49 @@ Aether AI is a high-end, planetary-scale intelligence platform designed for the 
 
 ---
 
+## 🛰️ Quick Start Guide (Zero-to-Launch)
+
+Follow these steps to deploy Aether AI from a fresh environment:
+
+### 1. Clone the Intelligence Hub
+```bash
+git clone https://github.com/aronjose2005/climate-change-data-analysis.git
+cd climate-change-data-analysis
+```
+
+### 2. Initialize Neural Environment (Venv)
+**Mac / Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**Windows:**
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install Forensic Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Deploy the Aether AI Terminal
+```bash
+streamlit run app.py
+```
+
+---
+
 ## ✅ Advantages
 - **Authority**: Built on 100% verified, non-simulated research records (14MB+ OWID Database).
 - **Interactivity**: Deep, multi-dimensional interactions including time-scrubbing and policy sandboxing.
 - **Predictive Depth**: Uses a non-linear Machine Learning core (Random Forest) for robust trend analysis over simple regression.
-- **Visual Fidelity**: Premium HUD aesthetic suitable for final-year project vivas and academic showcases.
 
-## ⚠️ Limitations (Disadvantages)
-- **Data Latency**: As the system relies on high-fidelity historical records, the "current" year depends on official agency release cycles (typically 2024-2025).
-- **Hardware Demand**: The immersive HUD and 3D geospatial rendering require a modern browser with GPU acceleration.
-- **Scientific Breadth**: Currently focuses on CO2 and Thermal Anomaly; secondary factors like Albedo and Ocean Acidification are stored but not yet simulated in the primary forecast.
-
----
-
-## 🛰️ Deployment Guide
-
-### 1. Environmental Handshake
-Ensure you are using the project's virtual environment:
-```bash
-./.venv/bin/python3 -m pip install pandas numpy plotly streamlit scikit-learn
-```
-
-### 2. System Launch
-Initialize the planetary intelligence link:
-```bash
-./.venv/bin/streamlit run app.py
-```
+## ⚠️ Limitations
+- **Data Latency**: Depends on official agency release cycles (typically updated through 2024).
+- **Hardware Demand**: Immersive HUD requires a modern browser with GPU acceleration.
 
 ---
 
